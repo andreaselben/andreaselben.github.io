@@ -18,7 +18,7 @@ The position is initially for two years, with the option of an extension for a t
 
 ### How to apply
 
-Please apply through the [PSI application portal](https://www.psi.ch/en/hr/job-opportunities/75390-postdoctoral-fellow-in-quantum-simulation-and-bosonic-quantum) by **25 November 2026**, including:
+Please apply through the [PSI application portal](https://www.psi.ch/en/hr/job-opportunities/75390-postdoctoral-fellow-in-quantum-simulation-and-bosonic-quantum) by **27 November 2026**, including:
 
 - your CV and publication list;
 - a brief statement of research interests;
