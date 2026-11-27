@@ -11,7 +11,7 @@ I am a tenure-track scientist at the [Paul Scherrer Institute](https://www.psi.c
 
 Together with PhD students and postdocs at PSI, and with theoretical and experimental partners around the world, I study quantum devices as controllable many-body systems — developing ways to probe, benchmark, learn from, and ultimately use them for quantum simulation and quantum computation.
 
-**I am currently looking for PhD students and postdocs — see [Opportunities](/opportunities/).**
+**I currently have an open postdoc position — see [Opportunities](/opportunities/).**
 
 A few directions we're currently working on:
 
